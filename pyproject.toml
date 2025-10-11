@@ -99,7 +99,7 @@ ipython = "^9.0.2"
 time-machine = "^2.16.0"
 dateparser = "1.2.1"
 types-dateparser = "^1.2.0.20250208"
-uvicorn = {extras = ["standard"], version = "^0.34.0"}
+uvicorn = {extras = ["standard"], version = "^0.37.0"}
 daphne = "^4.1.2"
 httpx = {extras = ["http2"], version = "^0.28.1"}
 django-model-utils = "^5.0.0"
